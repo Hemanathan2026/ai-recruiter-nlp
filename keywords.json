@@ -1,0 +1,166 @@
+{
+  "skills": {
+    "artificial intelligence": [
+      "artificial intelligence",
+      "ai"
+    ],
+    "machine learning": [
+      "machine learning",
+      "ml"
+    ],
+    "deep learning": [
+      "deep learning",
+      "dl"
+    ],
+    "natural language processing": [
+      "natural language processing",
+      "nlp"
+    ],
+    "computer vision": [
+      "computer vision",
+      "cv"
+    ],
+    "data analysis": [
+      "data analysis",
+      "data analytics"
+    ],
+    "data science": [
+      "data science"
+    ],
+    "generative ai": [
+      "generative ai",
+      "gen ai",
+      "genai"
+    ],
+    "neural networks": [
+      "neural network",
+      "neural networks"
+    ],
+    "cnn": [
+      "cnn",
+      "convolutional neural network"
+    ],
+    "rnn": [
+      "rnn",
+      "recurrent neural network"
+    ],
+    "natural language processing": [
+    "natural language processing",
+    "nlp"
+    ],
+    "computer vision": [
+    "computer vision",
+    "cv"
+    ],
+    "problem solving": [
+      "problem solving",
+      "problem-solving"
+    ],
+    "software development": [
+      "software development",
+      "software engineering"
+    ]
+  },
+
+  "technologies": {
+    "tensorflow": [
+      "tensorflow",
+      "tf"
+    ],
+    "pytorch": [
+      "pytorch"
+    ],
+    "keras": [
+      "keras"
+    ],
+    "opencv": [
+      "opencv",
+      "open cv"
+    ],
+    "scikit-learn": [
+      "scikit-learn",
+      "sklearn"
+    ],
+    "pandas": [
+      "pandas"
+    ],
+    "numpy": [
+      "numpy"
+    ],
+    "matplotlib": [
+      "matplotlib"
+    ],
+    "seaborn": [
+      "seaborn"
+    ],
+    "git": [
+      "git"
+    ],
+    "github": [
+      "github"
+    ],
+    "docker": [
+      "docker"
+    ],
+    "streamlit": [
+      "streamlit"
+    ],
+    "flask": [
+      "flask"
+    ],
+    "django": [
+      "django"
+    ],
+    "mongodb": [
+      "mongodb",
+      "mongo db"
+    ],
+    "mysql": [
+      "mysql"
+    ],
+    "postgresql": [
+      "postgresql",
+      "postgres"
+    ]
+  },
+
+  "languages": {
+    "python": [
+      "python"
+    ],
+    "java": [
+      "java"
+    ],
+    "c": [
+      "c"
+    ],
+    "c++": [
+      "c++",
+      "cpp"
+    ],
+    "c#": [
+      "c#",
+      "c sharp"
+    ],
+    "javascript": [
+      "javascript",
+      "js"
+    ],
+    "typescript": [
+      "typescript",
+      "ts"
+    ],
+    "html": [
+      "html"
+    ],
+    "css": [
+      "css"
+    ],
+    "sql": [
+      "sql"
+    ],
+    "r": [ "r",
+      "r programming"
+    ]
+  }
+}
